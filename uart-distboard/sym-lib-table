@@ -1,0 +1,7 @@
+(sym_lib_table
+  (lib (name TPS73633)(type Legacy)(uri ${KIPRJMOD}/../KicadComponents/lib/TPS73633.lib)(options "")(descr ""))
+  (lib (name xbee)(type Legacy)(uri ${KIPRJMOD}/../KicadComponents/lib/xbee.lib)(options "")(descr ""))
+  (lib (name usb_otg)(type Legacy)(uri ${KIPRJMOD}/../KicadComponents/lib/usb_otg.lib)(options "")(descr ""))
+  (lib (name powersupply)(type Legacy)(uri ${KIPRJMOD}/../KicadComponents/lib/powersupply.lib)(options "")(descr ""))
+  (lib (name Powerregulators)(type Legacy)(uri ${KIPRJMOD}/../KicadComponents/lib/Powerregulators.lib)(options "")(descr ""))
+)

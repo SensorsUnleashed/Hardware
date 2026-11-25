@@ -15,3 +15,6 @@
 [submodule "relayboard"]
 	path = relayboard
 	url = git@github.com:SensorsUnleashed/relayboard.git
+[submodule "P1PortTransmitter"]
+	path = P1PortTransmitter
+	url = git@github.com:SensorsUnleashed/P1PortTransmitter.git
