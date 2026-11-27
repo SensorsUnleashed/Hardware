@@ -18,3 +18,6 @@
 [submodule "P1PortTransmitter"]
 	path = P1PortTransmitter
 	url = git@github.com:SensorsUnleashed/P1PortTransmitter.git
+[submodule "ShuntController"]
+	path = ShuntController
+	url = git@github.com:SensorsUnleashed/ShuntController.git
